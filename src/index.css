@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    @apply font-sans;
+    background-color: #f5f0e8;
+    color: #0a0a0a;
+  }
+}
+
+@layer components {
+  .neo-card {
+    @apply bg-white border-2 border-black rounded-none;
+    box-shadow: 4px 4px 0px #000;
+  }
+  .neo-card-yellow {
+    @apply bg-[#ffe44d] border-2 border-black rounded-none;
+    box-shadow: 4px 4px 0px #000;
+  }
+  .neo-card-pink {
+    @apply bg-[#ff90e8] border-2 border-black rounded-none;
+    box-shadow: 4px 4px 0px #000;
+  }
+  .neo-card-blue {
+    @apply bg-[#90d5ff] border-2 border-black rounded-none;
+    box-shadow: 4px 4px 0px #000;
+  }
+  .neo-card-green {
+    @apply bg-[#b8f0a0] border-2 border-black rounded-none;
+    box-shadow: 4px 4px 0px #000;
+  }
+  .neo-btn {
+    @apply bg-[#ffe44d] border-2 border-black font-bold px-6 py-3 rounded-none transition-all duration-150 cursor-pointer;
+    box-shadow: 4px 4px 0px #000;
+  }
+  .neo-btn:hover {
+    transform: translate(2px, 2px);
+    box-shadow: 2px 2px 0px #000;
+  }
+  .neo-btn:active {
+    transform: translate(4px, 4px);
+    box-shadow: 0px 0px 0px #000;
+  }
+  .neo-btn-dark {
+    @apply bg-black text-[#ffe44d] border-2 border-black font-bold px-6 py-3 rounded-none transition-all duration-150 cursor-pointer;
+    box-shadow: 4px 4px 0px #ffe44d;
+  }
+  .neo-btn-dark:hover {
+    transform: translate(2px, 2px);
+    box-shadow: 2px 2px 0px #ffe44d;
+  }
+  .neo-input {
+    @apply w-full px-4 py-3 border-2 border-black rounded-none bg-white focus:outline-none focus:bg-[#f5f0e8] font-mono;
+    box-shadow: 3px 3px 0px #000;
+  }
+  .section { @apply py-20 px-4 max-w-6xl mx-auto; }
+  .section-title {
+    @apply text-4xl md:text-5xl font-black uppercase tracking-tight mb-12 inline-block;
+    font-family: 'Space Mono', monospace;
+  }
+  .section-title span {
+    @apply bg-[#ffe44d] px-2;
+  }
+  .tag {
+    @apply text-xs font-bold border-2 border-black px-3 py-1 bg-white uppercase tracking-wide;
+  }
+}
